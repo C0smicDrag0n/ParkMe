@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { ArrowRight, MapPin } from 'lucide-react';
+import { ArrowRight, CarFront } from 'lucide-react';
 import ColorBends from './components/ColorBends';
 import { BottomNavBar } from './components/ui/bottom-nav-bar';
 import { CustomerDashboard } from './components/customer/CustomerDashboard';
@@ -37,8 +37,8 @@ const DashboardShell: React.FC = () => {
       {/* Foreground App */}
       {!started ? (
         <div className="relative z-10 flex min-h-screen flex-col items-center justify-center px-6 text-center">
-          <div className="mb-6 flex h-14 w-14 items-center justify-center rounded-2xl border border-amber-400/30 bg-stone-950/55 text-amber-400 shadow-2xl backdrop-blur-xl">
-            <MapPin className="h-7 w-7" />
+          <div className="mb-6 flex h-14 w-14 items-center justify-center rounded-2xl border border-amber-400/30 bg-stone-950/75 text-amber-400 shadow-sm backdrop-blur-md">
+            <CarFront className="h-7 w-7" />
           </div>
           <h1 className="text-4xl font-bold tracking-tight text-amber-50 sm:text-6xl">
             NammaPark
