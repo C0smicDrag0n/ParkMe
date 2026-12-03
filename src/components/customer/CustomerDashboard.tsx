@@ -50,7 +50,7 @@ export const CustomerDashboard: React.FC = () => {
           </p>
         </div>
 
-        <div className="flex flex-col gap-3 rounded-2xl border border-amber-500/20 bg-stone-950/45 p-3 backdrop-blur-xl sm:flex-row sm:items-center">
+        <div className="flex flex-col gap-3 rounded-2xl border border-white/10 bg-stone-950/80 p-3 backdrop-blur-md sm:flex-row sm:items-center">
           <div className="relative flex-1">
             <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-amber-400/80" />
             <input
@@ -156,7 +156,7 @@ export const CustomerDashboard: React.FC = () => {
                     </div>
 
                     <div className="flex items-center gap-1 text-xs font-medium text-amber-200/70 transition-colors group-hover/p-card:text-amber-300">
-                      <span>Hover for specs</span>
+                      <span>Tap or hover for specs</span>
                       <ArrowRight className="h-3.5 w-3.5" />
                     </div>
                   </div>
@@ -207,8 +207,11 @@ export const CustomerDashboard: React.FC = () => {
                   <button
                     type="button"
                     disabled={!available}
-                    onClick={() => setBookingModalFacility(fac)}
-                    className="flex h-10 w-full items-center justify-center gap-1.5 rounded-xl bg-amber-500 text-xs font-bold text-stone-950 shadow-lg transition hover:bg-amber-400 disabled:cursor-not-allowed disabled:bg-stone-800 disabled:text-stone-500 [transform:translateZ(40px)]"
+                    onClick={(e) => {
+                      e.stopPropagation();
+                      setBookingModalFacility(fac);
+                    }}
+                    className="flex h-10 w-full items-center justify-center gap-1.5 rounded-xl bg-amber-500 text-xs font-bold text-stone-950 transition hover:bg-amber-400 disabled:cursor-not-allowed disabled:bg-stone-800 disabled:text-stone-500 [transform:translateZ(40px)]"
                   >
                     <Zap className="h-3.5 w-3.5 fill-current" />
                     {available ? `Book ${vehicleType} Slot` : 'Unavailable'}

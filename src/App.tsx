@@ -23,13 +23,15 @@ const DashboardShell: React.FC = () => {
           frequency={1}
           warpStrength={1}
           mouseInfluence={1}
-          noise={0.15}
+          noise={0.2}
           parallax={0.5}
           iterations={1}
-          intensity={1.5}
+          intensity={0.85}
           bandWidth={6}
           transparent
         />
+        {/* Matte dark dimming filter */}
+        <div className="absolute inset-0 bg-stone-950/55" />
       </div>
 
       {/* Foreground App */}

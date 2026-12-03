@@ -33,7 +33,7 @@ export function BottomNavBar({
       role="navigation"
       aria-label="Bottom Navigation"
       className={cn(
-        'flex h-[54px] min-w-[240px] max-w-[95vw] items-center space-x-1 rounded-full border border-amber-500/25 bg-stone-950/60 p-2 shadow-2xl shadow-black/50 backdrop-blur-xl',
+        'flex h-[54px] min-w-[240px] max-w-[95vw] items-center space-x-1 rounded-full border border-white/10 bg-stone-950/85 p-2 shadow-sm backdrop-blur-md',
         stickyBottom && 'fixed inset-x-0 top-5 z-30 mx-auto w-fit',
         className
       )}
